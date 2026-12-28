@@ -5,15 +5,14 @@ Fill during prework or the Slot 1 pause (Thu 10:35–10:45).
 ## Command run
 
 ```text
-# paste the exact command, e.g. claude --version
-# Cursor: agent --version, cursor-agent --version, or cursor --version
+claude --version
 ```
 
 ## Result
 
-- Exit / version string:
-- Working directory:
-- Tool: Claude Code / Codex / Cursor / other
+- Exit / version string: 0 / 2.1.330 (Claude Code)
+- Working directory: ~/Desktop/Corso/ac4e-eief-workshop
+- Tool: Claude Code
 
 ## Blocker (if any)
 
